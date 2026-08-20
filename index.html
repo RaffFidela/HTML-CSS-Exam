@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="script.js"></script>
+    <title>Moklet Esport Club</title>
+</head>
+<body>
+    <nav class="glass-navbar">
+        <h2>Moklet Esport Club</h2>
+            <label class="cir-search">
+                <svg
+                    class="cir-search__icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    >
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.34-4.34"></path>
+                </svg>
+    <input
+    class="cir-search__field"
+    type="search"
+    placeholder="Search"
+    aria-label="Search"
+    />
+    </label>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="tournament.html">Tournament</a></li>
+        </ul>
+    </nav>
+    <h1>Welcome to Moklet Esport Club!</h1>
+    <h2>Welcome Rafale!</h2>
+
+<section class="match-section">
+    <p>
+        Visit
+        <a href="https://liquipedia.net/" target="_blank" rel="noopener noreferrer">
+            Liquipedia
+        </a>
+        for more esports information.
+    </p>
+
+    <h2>Match Schedule</h2>
+
+    <table class="glass-table">
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Game Title</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>Mobile Legends</td>
+                <td>Upcoming</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Valorant</td>
+                <td>Ongoing</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>PUBG Mobile</td>
+                <td>Upcoming</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<div class="card">
+        <img
+            src="WhatsApp Image 2026-08-20 at 9.17.23 AM.jpeg"
+            alt="Moklet Esport Club"
+            class="card__image"
+        >
+        <div class="card__content">
+            <p class="card__title">Rafale Alfardean H.</p>
+            <p class="card__description">
+                Hello I'm Rafale Alfardean H. I am a student at SMK Telkom Malang, majoring in Software Engineering. I have a strong passion for programming and web development, and I enjoy creating innovative solutions through code.
+            </p>
+        </div>
+    </div>
+    <form class="registration-form">
+        <h2>Registration Form</h2>
+
+        <label for="gamertag">GamerTag</label>
+        <input type="text" id="gamertag" name="gamertag" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <fieldset>
+            <legend>Game Selection</legend>
+            <label><input type="radio" name="game" value="valorant" required> Valorant</label>
+            <label><input type="radio" name="game" value="mobile-legends"> Mobile Legends</label>
+            <label><input type="radio" name="game" value="pubg"> PUBG</label>
+        </fieldset>
+
+        <label class="checkbox-label">
+            <input type="checkbox" name="fair-play" required>
+            Fair Play
+        </label>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
